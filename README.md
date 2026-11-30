@@ -19,7 +19,7 @@ sudo dnf install fd fzf git luarocks nodejs nvim ripgrep libtree-sitter wget
 - macOS (Homebrew)
 
 ```bash
-brew install fd fzf git luarocks neovim node ripgrep tree-sitter wget
+brew install fd fzf git luarocks neovim node ripgrep tree-sitter-cli wget
 ```
 
 - Windows (Scoop)
